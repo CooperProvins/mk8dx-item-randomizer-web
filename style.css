@@ -47,6 +47,9 @@ main {
     padding: 1rem;
     text-align: center;
 }
+.shadow {
+    box-shadow: 0 0 8px 0 rgba(0,0,0,0.4);
+}
 .roundedContainer {
     outline: 0.25rem solid var(--color-outline);
     background-color: var(--color-bg-in);
