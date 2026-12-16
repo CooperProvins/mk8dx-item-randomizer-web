@@ -23,7 +23,7 @@ function showGrid(whichButton) {
     var textGrid = document.createElement("p");
     textGrid.id = "textGrid";
     textGrid.textContent = text;
-    textGrid.classList.add("roundedContainer");
+    textGrid.classList.add("roundedContainer", "shadow");
     document.getElementById("mainContent").appendChild(textGrid);
   }
   else {
