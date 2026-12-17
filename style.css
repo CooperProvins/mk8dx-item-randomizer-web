@@ -42,12 +42,14 @@ main {
     height: 6rem;
     font-size: 2rem;
     margin: 0 1rem;
-    box-shadow: 0 8px 0 var(--color-bg-in2), var(--style-customDropShadow);
+    box-shadow: 0 8px 0 var(--color-outline), var(--style-customDropShadow);
     margin-top: 8px;
+    outline: none;
 }
 #buttonGroup button:active{
     box-shadow: var(--style-customDropShadow);
     transform: translateY(8px);
+    outline: none;
 }
 #mainContent p {
     white-space: pre-line;
