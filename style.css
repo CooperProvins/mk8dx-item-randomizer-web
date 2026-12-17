@@ -6,8 +6,6 @@
     --color-outline: #2B2D42;
 
     --color-text: #2B2D42;
-
-    --style-customDropShadow: 0 0 1rem 0 rgba(0,0,0,0.4);    
 }
 html, body{
     min-height: 100vh;
@@ -16,7 +14,6 @@ html, body{
 }
 body {
     min-height: 100vh;
-    min-height: 100dvh; /* tracks the visible mobile viewport */
     display: flex;
     flex-direction: column;
     font-family: Helvetica, sans-serif;
@@ -37,16 +34,25 @@ main {
     justify-content: center;
     align-items: center;
 }
-#buttonGroup button{
+button {
     width: 6rem;
     height: 6rem;
     font-size: 2rem;
-    margin: 0 1rem;
-    box-shadow: 0 8px 0 var(--color-outline), var(--style-customDropShadow);
-    margin-top: 8px;
+    margin: 0.5rem 1rem 0;
+    outline: none;
+    border: none;
+    box-shadow: 0 8px 0 var(--color-outline);
+    transform: translateY(0px);
 }
-#buttonGroup button:active{
-    box-shadow: var(--style-customDropShadow);
+#buttonGroup button {
+    outline: none;
+}
+.selected {
+    box-shadow: 0 4px 0 var(--color-outline);
+    transform: translateY(4px);
+}
+button:active{
+    box-shadow: 0 0 0 var(--color-outline);
     transform: translateY(8px);
 }
 #mainContent p {
@@ -54,9 +60,6 @@ main {
     font-size: 2rem;
     padding: 1rem;
     text-align: center;
-}
-.shadow {
-    box-shadow: var(--style-customDropShadow);
 }
 .roundedContainer {
     background-color: var(--color-bg-in);
@@ -72,7 +75,7 @@ footer {
 a {
     color: var(--color-text);
 }
-@animation popInAnimation {
+@keyframes popInKeyframes {
     from {
         transform: scale(0.9);
     }

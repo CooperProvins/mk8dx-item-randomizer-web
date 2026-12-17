@@ -1,12 +1,18 @@
-function showGrid(whichButton) {
+function buttonClick(element) {
+  if (element.id === "teamButton"){
+    showGrid(4);
+    element.classList.add("selected");
+    document.getElementById("soloButton").classList.remove("selected");
+  }
+  else if (element.id === "soloButton"){
+    showGrid(2);
+    element.classList.add("selected");
+    document.getElementById("teamButton").classList.remove("selected");
+  }
+}
+
+function showGrid(maxRandom) {
   var text = "";
-  var maxRandom = 2;
-  if (whichButton === 'team'){
-    maxRandom = 4;
-  }
-  else if (whichButton === 'solo'){
-    maxRandom = 2;
-  }
 
   for (let i = 0; i < 3; i++){
     for (let j = 0; j < 6; j++){
@@ -23,7 +29,7 @@ function showGrid(whichButton) {
     var textGrid = document.createElement("p");
     textGrid.id = "textGrid";
     textGrid.textContent = text;
-    textGrid.classList.add("roundedContainer", "shadow");
+    textGrid.classList.add("roundedContainer");
     document.getElementById("mainContent").appendChild(textGrid);
   }
   else {
